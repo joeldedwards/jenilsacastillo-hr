@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Dialog, DialogPanel } from '@headlessui/react'
-import logo from "../assets/logo.png";
+import logo from "../assets/logo.webp";
 import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import { LiaTimesSolid } from "react-icons/lia";
 
@@ -17,11 +17,11 @@ function Header() {
     <header className="w-full absolute top-0 left-0 right-0 z-50 flex items-center justify-between py-4 px-6 lg:px-[60px]">
       <div className="flex w-full items-center justify-between lg:justify-start">
         <div className="logo flex items-center justify-center w-10 h-10 rounded-xl bg-[var(--color-theme)]">
-            <img className="w-7 h-auto" src={logo} alt="Jenilsa Castillo" />
+          <img className="w-7 h-auto" src={logo} alt="Jenilsa Castillo" />
         </div>
         <nav className="gap-8 ml-10 font-medium hidden md:flex">
           {navigation.map((item) => (
-            <a key={item.name} href={item.href} className="hover:text-[var(--theme-color2)]">
+            <a key={item.name} href={item.href} className="hover:text-theme-dark">
               {item.name}
             </a>
           ))}
@@ -31,6 +31,7 @@ function Header() {
             type="button"
             onClick={() => setMobileMenuOpen(true)}
             className="-m-2.5 inline-flex items-center justify-center p-2.5 bg-transparent"
+            aria-label="Open menu"
           ><HiOutlineMenuAlt3 className="text-2xl" />
           </button>
         </div>
@@ -57,7 +58,7 @@ function Header() {
           <div className="mt-6 flow-root h-screen">
             <div className="space-y-2 py-6 flex-1 flex-col h-full flex-nowrap justify-center items-center text-center text-lg font-medium">
               {navigation.map((item) => (
-                <a key={item.name} href={item.href} className="w-full flex hover:text-[var(--theme-color2)] mb-6">
+                <a key={item.name} href={item.href} className="w-full flex hover:text-theme-dark mb-6">
                   {item.name}
                 </a>
               ))}

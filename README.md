@@ -1,69 +1,92 @@
-# React + TypeScript + Vite
+Jenilsa Castillo | Professional Portfolio SPA
+=============================================
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, single-page application (SPA) built for an HR Executive and Certified Life Coach. This project features a modern, "feature-based" architecture designed for 2026 web standards, focusing on fluid animations and accessible UI.
 
-Currently, two official plugins are available:
+Website: [Link here](https://jenilsacastillo.com/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![alt text](image.png)
 
-## Expanding the ESLint configuration
+🚀 Technical Highlights
+-----------------------
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+-   **GSAP & ScrollTrigger Integration:** Utilizes high-end scroll-driven animations for a premium user experience.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+-   **Modern React Architecture:** Organized using a feature-based structure to ensure scalability and clean code separation.
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+-   **Tailwind CSS Integration:** Leveraging a custom-configured theme for consistent branding across typography and layout.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+-   **Accessibility Focused:** Built with semantic HTML5 and ARIA labels for screen reader compatibility.
+
+-   **Responsive Design:** Fully optimized for mobile, tablet, and desktop using Tailwind's utility-first grid system.
+
+🛠️ Built With
+--------------
+
+| **Tech** | **Purpose** |
+| --- | --- |
+| **React 18** | Core Framework & Component Architecture |
+| **Vite** | Next-generation frontend tooling for fast builds |
+| **GSAP** | Industry-standard animation engine for smooth transitions |
+| **Tailwind CSS** | Custom-themed utility framework for professional styling |
+| **Headless UI** | Unstyled, fully accessible UI components for the navigation system |
+| **Framer Motion** | Used for global page progress tracking |
+
+📁 Key Project Structure
+------------------------
+
+Plaintext
+
+```
+src/
+├── assets/          # Optimized branding assets and photography
+├── components/      # Reusable UI primitives (Header, Footer)
+├── sections/        # Main SPA content sections (Hero, About, Services)
+├── styles/          # Tailwind configuration and global CSS variables
+└── App.tsx          # Main entry point with global scroll tracking
+
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+🏁 Getting Started
+------------------
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1.  **Clone the repo:**
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+    Bash
+
+    ```
+    git clone https://github.com/joeldedwards/jenilsacastillo.com.git
+
+    ```
+
+2.  **Install dependencies:**
+
+    Bash
+
+    ```
+    npm install
+
+    ```
+
+3.  **Run in development mode:**
+
+    Bash
+
+    ```
+    npm run dev
+
+    ```
+
+4.  **Build for production:**
+
+    Bash
+
+    ```
+    npm run build
+
+    ```
+
+📝 License
+----------
+
+Distributed under the MIT License.

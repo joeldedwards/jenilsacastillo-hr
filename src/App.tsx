@@ -1,7 +1,7 @@
 import { motion, useScroll } from "framer-motion"
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Services from "./components/Services";
+import Hero from "./sections/Hero";
+import About from "./sections/About";
+import Services from "./sections/Services";
 import Footer from "./components/Footer";
 
 function App() {
